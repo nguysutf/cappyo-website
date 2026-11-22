@@ -74,12 +74,16 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 }
 .header-layout { flex-wrap: wrap; }
 
+.header-brand img { inline-size: 9.5rem; }
+
 .wordmark {
+  gap: 0.5rem;
   color: var(--violet);
-  font: 780 2.25rem/1 var(--display-font);
+  font: 780 1.75rem/1 var(--display-font);
   letter-spacing: -0.04em;
   text-decoration: none;
 }
+.wordmark img { inline-size: 2.125rem; }
 
 .site-nav, .site-footer nav {
   display: flex;
@@ -479,7 +483,6 @@ a.video-lesson-entry:focus-visible { position: relative; outline-offset: -3px; }
 
 .site-footer { border-block-start: 1px solid var(--rule); border-block-end: 0; }
 .footer-layout { min-block-size: 4.5rem; }
-.site-footer .wordmark { font-size: 1.75rem; }
 .site-footer nav { gap: 0 1rem; font-size: 0.875rem; }
 
 .capture-backdrop { position: fixed; inset: 0; background: #211a2f99; }
@@ -539,7 +542,7 @@ ui-dialog-description { display: block; margin-block: 0.625rem 0.875rem; color: 
 @media (max-width: 650px) {
   .site-header { position: relative; }
   .header-layout { min-block-size: 3.75rem; gap: 0 1rem; }
-  .site-header .wordmark { font-size: 2rem; }
+  .header-brand img { inline-size: clamp(7.25rem, 32vw, 7.5rem); }
   .site-nav { display: none; }
   .mobile-nav { display: block; }
   .mobile-nav summary { display: flex; align-items: center; gap: 0.5rem; min-block-size: 2.75rem; padding-inline: 0.375rem; list-style: none; font-size: 0.9375rem; font-weight: 675; cursor: pointer; }

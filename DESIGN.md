@@ -135,7 +135,9 @@ As capturas do Cappyo App mantêm suas cores e seus elementos. A área lavanda d
 
 ## Typography
 
-Bricolage Grotesque conduz os títulos e o nome Cappyo. A fonte do sistema sustenta o texto corrido, e a monoespaçada mantém os comandos e a pontuação do SQL distinguíveis.
+Bricolage Grotesque conduz os títulos e o nome Cappyo no rodapé. A fonte do sistema sustenta o texto corrido, e a monoespaçada mantém os comandos e a pontuação do SQL distinguíveis.
+
+A assinatura horizontal no cabeçalho e na imagem de compartilhamento usa a arte fornecida pela equipe. O rodapé combina o mascote inteiro com o nome em texto. Os ícones pequenos usam um recorte do rosto. [Originais e formatos da marca](./assets/brand/README.md)
 
 - **Display:** título principal fluido, com ajuste específico para celulares.
 - **Headline:** títulos de seção em Bricolage, com entrelinha compacta e corpo menor que o destaque principal.
