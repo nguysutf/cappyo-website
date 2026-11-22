@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-21T03:00:39.682Z",
+  "title": "Design System: Cappyo",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Marfim",
+        "tonalRamp": [
+          "oklch(15% 0.003 81.8)",
+          "oklch(26% 0.006 81.8)",
+          "oklch(38% 0.008 81.8)",
+          "oklch(50% 0.010 81.8)",
+          "oklch(62% 0.009 81.8)",
+          "oklch(74% 0.007 81.8)",
+          "oklch(86% 0.005 81.8)",
+          "oklch(95% 0.003 81.8)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "tonalRamp": [
+          "oklch(15% 0.012 298.6)",
+          "oklch(26% 0.022 298.6)",
+          "oklch(38% 0.032 298.6)",
+          "oklch(50% 0.040 298.6)",
+          "oklch(62% 0.037 298.6)",
+          "oklch(74% 0.029 298.6)",
+          "oklch(86% 0.019 298.6)",
+          "oklch(95% 0.010 298.6)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Cinza violeta",
+        "tonalRamp": [
+          "oklch(15% 0.010 304.3)",
+          "oklch(26% 0.018 304.3)",
+          "oklch(38% 0.026 304.3)",
+          "oklch(50% 0.032 304.3)",
+          "oklch(62% 0.029 304.3)",
+          "oklch(74% 0.023 304.3)",
+          "oklch(86% 0.015 304.3)",
+          "oklch(95% 0.008 304.3)"
+        ]
+      },
+      "violet": {
+        "role": "primary",
+        "displayName": "Violeta de anotação",
+        "tonalRamp": [
+          "oklch(15% 0.051 292.5)",
+          "oklch(26% 0.094 292.5)",
+          "oklch(38% 0.136 292.5)",
+          "oklch(50% 0.170 292.5)",
+          "oklch(62% 0.157 292.5)",
+          "oklch(74% 0.123 292.5)",
+          "oklch(86% 0.080 292.5)",
+          "oklch(95% 0.043 292.5)"
+        ]
+      },
+      "violet-dark": {
+        "role": "primary",
+        "displayName": "Violeta profundo",
+        "tonalRamp": [
+          "oklch(15% 0.026 301.0)",
+          "oklch(26% 0.048 301.0)",
+          "oklch(38% 0.070 301.0)",
+          "oklch(50% 0.087 301.0)",
+          "oklch(62% 0.080 301.0)",
+          "oklch(74% 0.063 301.0)",
+          "oklch(86% 0.041 301.0)",
+          "oklch(95% 0.022 301.0)"
+        ]
+      },
+      "lavender": {
+        "role": "secondary",
+        "displayName": "Lavanda do caderno",
+        "tonalRamp": [
+          "oklch(15% 0.008 302.6)",
+          "oklch(26% 0.015 302.6)",
+          "oklch(38% 0.021 302.6)",
+          "oklch(50% 0.026 302.6)",
+          "oklch(62% 0.024 302.6)",
+          "oklch(74% 0.019 302.6)",
+          "oklch(86% 0.012 302.6)",
+          "oklch(95% 0.007 302.6)"
+        ]
+      },
+      "mint": {
+        "role": "secondary",
+        "displayName": "Menta de apoio",
+        "tonalRamp": [
+          "oklch(15% 0.007 168.7)",
+          "oklch(26% 0.012 168.7)",
+          "oklch(38% 0.018 168.7)",
+          "oklch(50% 0.023 168.7)",
+          "oklch(62% 0.021 168.7)",
+          "oklch(74% 0.016 168.7)",
+          "oklch(86% 0.011 168.7)",
+          "oklch(95% 0.006 168.7)"
+        ]
+      },
+      "pine": {
+        "role": "secondary",
+        "displayName": "Verde pinho",
+        "tonalRamp": [
+          "oklch(15% 0.021 180.0)",
+          "oklch(26% 0.039 180.0)",
+          "oklch(38% 0.056 180.0)",
+          "oklch(50% 0.070 180.0)",
+          "oklch(62% 0.065 180.0)",
+          "oklch(74% 0.051 180.0)",
+          "oklch(86% 0.033 180.0)",
+          "oklch(95% 0.018 180.0)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Linha lavanda",
+        "tonalRamp": [
+          "oklch(15% 0.010 311.7)",
+          "oklch(26% 0.018 311.7)",
+          "oklch(38% 0.026 311.7)",
+          "oklch(50% 0.033 311.7)",
+          "oklch(62% 0.030 311.7)",
+          "oklch(74% 0.024 311.7)",
+          "oklch(86% 0.016 311.7)",
+          "oklch(95% 0.008 311.7)"
+        ]
+      },
+      "frame-edge": {
+        "role": "neutral",
+        "displayName": "Contorno lavanda",
+        "tonalRamp": [
+          "oklch(15% 0.015 305.9)",
+          "oklch(26% 0.027 305.9)",
+          "oklch(38% 0.039 305.9)",
+          "oklch(50% 0.049 305.9)",
+          "oklch(62% 0.045 305.9)",
+          "oklch(74% 0.035 305.9)",
+          "oklch(86% 0.023 305.9)",
+          "oklch(95% 0.012 305.9)"
+        ]
+      },
+      "off-white": {
+        "role": "neutral",
+        "displayName": "Papel claro",
+        "tonalRamp": [
+          "oklch(15% 0.001 78.3)",
+          "oklch(26% 0.002 78.3)",
+          "oklch(38% 0.004 78.3)",
+          "oklch(50% 0.005 78.3)",
+          "oklch(62% 0.004 78.3)",
+          "oklch(74% 0.003 78.3)",
+          "oklch(86% 0.002 78.3)",
+          "oklch(95% 0.001 78.3)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Branco",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(50% 0.000 0.0)",
+          "oklch(62% 0.000 0.0)",
+          "oklch(74% 0.000 0.0)",
+          "oklch(86% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "syntax-keyword": {
+        "role": "secondary",
+        "displayName": "Lavanda de sintaxe",
+        "tonalRamp": [
+          "oklch(15% 0.025 302.0)",
+          "oklch(26% 0.045 302.0)",
+          "oklch(38% 0.066 302.0)",
+          "oklch(50% 0.082 302.0)",
+          "oklch(62% 0.076 302.0)",
+          "oklch(74% 0.059 302.0)",
+          "oklch(86% 0.039 302.0)",
+          "oklch(95% 0.021 302.0)"
+        ]
+      },
+      "syntax-literal": {
+        "role": "secondary",
+        "displayName": "Menta de sintaxe",
+        "tonalRamp": [
+          "oklch(15% 0.019 168.8)",
+          "oklch(26% 0.035 168.8)",
+          "oklch(38% 0.052 168.8)",
+          "oklch(50% 0.065 168.8)",
+          "oklch(62% 0.059 168.8)",
+          "oklch(74% 0.046 168.8)",
+          "oklch(86% 0.030 168.8)",
+          "oklch(95% 0.016 168.8)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Título principal",
+        "purpose": "Abre a leitura e dá ênfase violeta à consulta SQL."
+      },
+      "headline": {
+        "displayName": "Título de seção",
+        "purpose": "Distingue as etapas, a trilha e a origem acadêmica."
+      },
+      "title": {
+        "displayName": "Título de etapa",
+        "purpose": "Organiza ações curtas dentro de uma lista."
+      },
+      "body": {
+        "displayName": "Texto corrido",
+        "purpose": "Sustenta a leitura da explicação em fonte do sistema."
+      },
+      "label": {
+        "displayName": "Rótulo contextual",
+        "purpose": "Identifica estado ou resultado junto ao conteúdo."
+      },
+      "code": {
+        "displayName": "Comando SQL",
+        "purpose": "Mantém sintaxe, pontuação e alinhamento legíveis."
+      }
+    },
+    "motion": [
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Reduz as durações de animação e transição e usa rolagem automática."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet-wide",
+        "value": "980px"
+      },
+      {
+        "name": "tablet-demo",
+        "value": "880px"
+      },
+      {
+        "name": "mobile",
+        "value": "650px"
+      },
+      {
+        "name": "compact-result",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ação principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Encaminha à demonstração do app.",
+      "html": "<a class=\"ds-primary\" href=\"#demonstracao\">Ver como o app funciona <svg width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"M2.5 2.5l9 9m0-7v7h-7\"/></svg></a>",
+      "css": ".ds-primary { display: inline-flex; align-items: center; justify-content: space-between; gap: 1rem; min-block-size: 3.5rem; padding: 0.625rem 1.125rem; border-radius: 7px; background: var(--violet, #5632a2); color: #fff; text-decoration: none; font: 730 1.0625rem/1.55 system-ui, sans-serif; } .ds-primary:hover { background: var(--violet-dark, #352051); } .ds-primary:focus-visible { outline: 3px solid var(--violet, #5632a2); outline-offset: 4px; } @media (max-width: 650px) { .ds-primary { min-block-size: 3rem; font-size: 1rem; } }"
+    },
+    {
+      "name": "Fechamento do diálogo",
+      "kind": "button",
+      "refersTo": "button-close",
+      "description": "Ação compacta de fechamento na captura ampliada.",
+      "html": "<button class=\"ds-close\" type=\"button\">Fechar</button>",
+      "css": ".ds-close { min-block-size: 2.75rem; padding: 0.375rem 0.75rem; border: 0; border-radius: 6px; background: var(--violet, #5632a2); color: #fff; font: 700 1rem/1.55 system-ui, sans-serif; cursor: pointer; } .ds-close:hover { background: var(--violet-dark, #352051); } .ds-close:focus-visible { outline: 3px solid var(--violet, #5632a2); outline-offset: 4px; }"
+    },
+    {
+      "name": "Ampliação da captura",
+      "kind": "button",
+      "refersTo": "capture-action",
+      "description": "Ação textual para ver os detalhes de uma captura.",
+      "html": "<button class=\"ds-capture\" type=\"button\">Ampliar captura</button>",
+      "css": ".ds-capture { display: inline-flex; align-items: center; min-block-size: 2.75rem; padding: 0; border: 0; background: transparent; color: var(--violet, #5632a2); text-decoration: underline; text-underline-offset: 4px; font: 700 0.875rem/1.55 system-ui, sans-serif; cursor: pointer; } .ds-capture:hover { color: var(--violet-dark, #352051); text-decoration-thickness: 2px; } .ds-capture:focus-visible { outline: 3px solid var(--violet, #5632a2); outline-offset: 4px; }"
+    },
+    {
+      "name": "Indicador de resultado",
+      "kind": "chip",
+      "refersTo": "status-chip",
+      "description": "Nomeia o resultado de uma consulta ou o estado de uma lição.",
+      "html": "<p class=\"ds-result\">3 linhas retornadas</p>",
+      "css": ".ds-result { inline-size: fit-content; margin: 0; padding: 0.25rem 0.625rem; border: 1px solid #a7cdbf; border-radius: 30px; background: var(--mint, #e0f3eb); color: var(--pine, #135b50); font: 700 0.875rem/1.55 system-ui, sans-serif; }"
+    },
+    {
+      "name": "Bloco de SQL",
+      "kind": "custom",
+      "refersTo": "code-block",
+      "description": "Distingue comandos e valores num bloco de leitura com fundo violeta profundo.",
+      "html": "<pre class=\"ds-query\"><code><span class=\"ds-keyword\">SELECT</span> name, email\n<span class=\"ds-keyword\">FROM</span> users\n<span class=\"ds-keyword\">WHERE</span> active = <b class=\"ds-value\">true</b>;</code></pre>",
+      "css": ".ds-query { margin: 0; padding: 0.75rem; border-radius: 7px; background: var(--violet-dark, #352051); color: var(--off-white, #fffdfa); font: 0.875rem/1.62 var(--code-font, ui-monospace, monospace); white-space: pre-wrap; overflow-wrap: anywhere; } .ds-query code { font-family: inherit; } .ds-keyword { color: #dbc5ff; } .ds-value { color: #b7efd9; font-weight: 600; }"
+    },
+    {
+      "name": "Navegação principal",
+      "kind": "nav",
+      "description": "Links em linha com sublinhado e mudança de cor ao passar o ponteiro.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navegação principal\"><a href=\"#como-funciona\">Como funciona</a><a href=\"#trilha\">Trilha</a><a href=\"#videoaula\">Videoaula</a><a href=\"#projeto\">Projeto</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 0.25rem clamp(1rem, 2.1vw, 1.875rem); color: var(--ink, #211a2f); font: 650 0.9375rem/1.55 system-ui, sans-serif; } .ds-nav a { display: inline-flex; align-items: center; min-block-size: 2.75rem; color: inherit; text-decoration: none; } .ds-nav a:hover { color: var(--violet, #5632a2); text-decoration: underline; text-underline-offset: 4px; } .ds-nav a:focus-visible { outline: 3px solid var(--violet, #5632a2); outline-offset: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Caderno de consultas",
+    "overview": "O marfim dá unidade à leitura. A tipografia densa dos títulos e o violeta das ações orientam o olhar. Linhas finas organizam listas, etapas e seções com a cadência de um caderno.\n\nAs capturas do Cappyo App mantêm suas cores e seus elementos. A área lavanda distingue a demonstração da leitura. A menta aproxima o feedback dos recursos de apoio.",
+    "keyCharacteristics": [
+      "Marfim, tinta e violeta nas superfícies principais.",
+      "Títulos expressivos e leitura em fonte do sistema.",
+      "Capturas reais legendadas e recortes adequados ao espaço disponível.",
+      "Listas com divisórias finas e áreas de toque generosas."
+    ],
+    "rules": [
+      {
+        "name": "The Action and Feedback Rule",
+        "body": "Use violeta para ações e menta com verde pinho para informação de apoio e feedback.",
+        "section": "colors"
+      },
+      {
+        "name": "The SQL Code Rule",
+        "body": "Use monoespaçada nos comandos e preserve a distinção de palavras-chave e literais no bloco SQL.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Mantenha o violeta de foco visível, com espaço entre o contorno e o controle.",
+      "Use recortes de captura que preservem o conteúdo e mantenha seu contexto em texto.",
+      "Conserve as distinções de cor e o rótulo dos estados da trilha."
+    ],
+    "donts": []
+  }
+}

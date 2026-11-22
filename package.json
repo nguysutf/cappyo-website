@@ -1,0 +1,24 @@
+{
+  "name": "cappyo-website",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "packageManager": "bun@1.4.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "html-validate index.html 'docs/**/*.html'",
+    "check": "bun run lint && bun run build && html-validate dist/index.html"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "0.1.0-beta.13",
+    "@ui-sdk/web": "0.1.0-beta.13"
+  },
+  "devDependencies": {
+    "html-validate": "^11.21.1",
+    "vite": "^8.3.8"
+  }
+}
