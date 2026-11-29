@@ -1,240 +1,118 @@
-# Cappyo
+<div align="center">
 
-**Recurso Educacional Aberto para o ensino de SQL**
+![Vite](https://img.shields.io/badge/vite-8-646cff)
+![Bun](https://img.shields.io/badge/bun-1.4-f9f1e1)
+![HTML5](https://img.shields.io/badge/html5-css3-e34f26)
+![Cloudflare Pages](https://img.shields.io/badge/cloudflare-pages-f38020)
+![Status](https://img.shields.io/badge/status-publicado-10b981)
 
-O **Cappyo** é um Recurso Educacional Aberto (REA) desenvolvido como projeto acadêmico da unidade curricular **Certificadora da Competência Comum**, da Universidade Tecnológica Federal do Paraná (UTFPR), campus Cornélio Procópio.
+</div>
 
-O projeto tem como objetivo tornar o aprendizado de **SQL (Structured Query Language)** mais acessível, interativo e envolvente, combinando materiais didáticos, exercícios práticos e elementos de gamificação.
+<h1 align="center">
+  <img src="assets/brand/originais/cappyo-horizontal.png" alt="Cappyo" width="200">
+</h1>
 
-Inspirado em plataformas de aprendizagem gamificada, como o Duolingo, o Cappyo propõe uma experiência progressiva, na qual estudantes desenvolvem conhecimentos sobre bancos de dados e SQL por meio de explicações, exemplos e desafios.
+<h4 align="center">Cappyo Website: landing page e documentação do Recurso Educacional Aberto para aprender SQL jogando</h4>
 
-> **Estado do projeto:** em desenvolvimento. A landing page está implementada, enquanto os materiais didáticos e as funcionalidades da aplicação estão sendo desenvolvidos progressivamente.
+<p align="center">
+  <a href="https://cappyo.pages.dev/">Website</a> •
+  <a href="https://cappyo-3k56.vercel.app/">Cappyo App</a> •
+  <a href="#funcionalidades">Funcionalidades</a> •
+  <a href="#dependências">Dependências</a> •
+  <a href="#instalação">Instalação</a> •
+  <a href="#publicação">Publicação</a>
+</p>
 
-## Acesso ao projeto
+<h1 align="center"></h1>
 
-- **Website:** https://nguysutf.github.io/cappyo-website/
-- **Documentação inicial:** https://nguysutf.github.io/cappyo-website/docs/
-- **Repositório do website:** https://github.com/nguysutf/cappyo-website
-- **Repositório da aplicação:** https://github.com/nguysutf/cappyo
+## Resumo
 
-## Objetivos
+Este repositório reúne a landing page oficial, o roteiro pedagógico das videoaulas e a documentação acadêmica do **Cappyo**, um Recurso Educacional Aberto (REA) para o ensino introdutório de Structured Query Language (SQL).
 
-O Cappyo busca proporcionar uma experiência introdutória de aprendizagem de SQL, permitindo que pessoas sem experiência prévia em bancos de dados desenvolvam conhecimentos teóricos e práticos de maneira gradual.
+A landing page segue a mesma identidade visual, tipografia (`Nunito Variable`), paleta de cores dos módulos e animações do mascote **Cappy** presentes na aplicação principal ([nguysutf/cappyo](https://github.com/nguysutf/cappyo)). Ela apresenta a proposta do projeto e oferece prévias interativas da trilha de SQL, do feedback imediato e do Laboratório de SQL antes de encaminhar o visitante para o [Cappyo App](https://cappyo-3k56.vercel.app/).
 
-Seus principais objetivos são:
+Projeto desenvolvido na disciplina Certificadora de Competência Comum da Universidade Tecnológica Federal do Paraná (UTFPR), Campus Cornélio Procópio.
 
-- Apresentar os fundamentos de bancos de dados relacionais e da linguagem SQL.
-- Disponibilizar materiais didáticos com linguagem simples e exemplos contextualizados.
-- Organizar os conteúdos em uma trilha progressiva de aprendizagem.
-- Desenvolver exercícios interativos para aplicação dos conhecimentos.
-- Utilizar elementos de gamificação para incentivar o aprendizado contínuo.
-- Disponibilizar publicamente os materiais educacionais produzidos pelo projeto.
+## Autores
 
-### Público-alvo
+* Caelayne Aparecida Ribeiro Soares, Iandê de Freitas Richalski, João Vitor de Oliveira Pinho, Luiz Felipe Fernandes Ramos e Pedro Lucas Sales Larini.
 
-O projeto é direcionado principalmente a estudantes iniciantes em tecnologia, programação e bancos de dados, além de pessoas interessadas em aprender SQL de forma autônoma.
+## Funcionalidades
 
-## Organização do Cappyo
+- **Apresentação com o Cappy:** entrada direta alinhada ao estilo visual do app, com acesso rápido ao [Cappyo App](https://cappyo-3k56.vercel.app/) no cabeçalho fixo (desktop e mobile).
+- **Trilha interativa de SQL:** prévia fiel da trilha em curva SVG com botões circulares 3D clicáveis e alternância entre os cinco módulos (**SQL Básico**, **Manipulação de Dados**, **WHERE Avançado**, **Gerenciamento de Tabelas** e **JOIN** — 29 lições no app).
+- **Demonstração de feedback animado:** barra de resposta correta com o Cappy comemorando (`acertou`) e confetes disparados ao entrar na tela ou ao clicar em **Continuar**.
+- **Laboratório de SQL interativo:** janela integrada com as tabelas retráteis da base **Loja** (`clientes`, `produtos` e `pedidos`), cinco consultas de exemplo executáveis na hora, tabela de resultados em HTML e a animação do Cappy espiando (`espiando`) no topo do quadro.
+- **Videoaulas de SQL:** lista das cinco aulas em ordem pedagógica, com miniaturas locais, carregamento sob demanda do player oficial do YouTube (`youtube-nocookie.com`), legendas em português e link direto para a playlist.
+- **Documentação e roteiro pedagógico:** proposta acadêmica disponível em `/docs/` e roteiro detalhado das videoaulas em `/docs/roteiro.html` (e Markdown original em `/docs/roteiros-videoaulas-cappyo.md`).
+- **Acessibilidade e desempenho:** HTML semântico validado com `html-validate`, navegação por teclado, fonte `Nunito Variable` hospedada localmente, layout responsivo e respeito a `prefers-reduced-motion`.
 
-O projeto está dividido em dois ambientes complementares.
+## Dependências
 
-### Cappyo Website
+- Node.js (`24.x`)
+- Bun (`1.4.0`)
+- Vite 8 (build multipágina)
+- HTML5, CSS3 e JavaScript vanilla (Web Animations API e `ResizeObserver`)
+- `html-validate` (validação do código-fonte e do HTML gerado)
 
-O **Cappyo Website** é responsável pela apresentação pública do projeto e pela organização de sua documentação.
+## Instalação
 
-Está prevista a disponibilização de materiais teóricos, exemplos explicativos e videoaulas nesse ambiente, permitindo que estudantes consultem os conteúdos antes e durante as atividades práticas.
-
-Atualmente, o website conta com uma landing page responsiva e uma página contendo a proposta acadêmica inicial do projeto.
-
-### Cappyo App
-
-O **Cappyo App** corresponde à aplicação educacional interativa, destinada à prática dos conhecimentos apresentados nos materiais didáticos.
-
-Entre as funcionalidades previstas estão:
-
-- Exercícios de múltipla escolha e preenchimento de comandos SQL.
-- Organização e interpretação de consultas.
-- Escrita e execução de comandos SQL.
-- Feedback sobre as respostas dos estudantes.
-- Progressão por lições, fases e níveis.
-- Mecânicas de gamificação, como experiência (XP), vidas e acompanhamento do progresso.
-
-Essas funcionalidades fazem parte do planejamento e não devem ser interpretadas como integralmente implementadas.
-
-## Metodologia pedagógica
-
-A proposta educacional do Cappyo está organizada em três elementos complementares:
-
-| Elemento | Descrição |
-|---|---|
-| **Conteúdo textual** | Explicações teóricas e exemplos práticos organizados por assunto, disponibilizados no website. |
-| **Videoaulas** | Vídeos curtos, planejados para ter entre 5 e 7 minutos, acompanhados de legendas como recurso de acessibilidade. |
-| **Implementação prática** | Exercícios e atividades interativas desenvolvidos na aplicação Cappyo para reforçar os conhecimentos apresentados. |
-
-A integração desses elementos busca proporcionar uma aprendizagem progressiva, associando a compreensão dos conceitos à sua aplicação prática.
-
-## Conteúdos previstos
-
-A trilha introdutória de SQL contempla os seguintes módulos:
-
-1. **SQL Básico:** introdução aos bancos de dados relacionais e aos comandos fundamentais.
-2. **Manipulação de Dados:** operações de inserção, atualização e exclusão de registros.
-3. **WHERE Avançado:** condições, operadores e filtragem de informações.
-4. **Gerenciamento de Tabelas:** criação e alteração de estruturas de tabelas.
-5. **JOIN:** relacionamentos entre tabelas e combinação de informações.
-
-Outros conceitos, como ordenação e agregação de dados, também fazem parte da proposta de aprendizagem.
-
-A organização e a disponibilidade dos materiais poderão evoluir durante o desenvolvimento do projeto.
-
-## Tecnologias utilizadas
-
-### Website
-
-- **HTML5:** estruturação semântica do conteúdo.
-- **CSS3:** estilização, responsividade e apresentação visual.
-- **GitHub Pages:** publicação do website e da documentação.
-- **Git e GitHub:** versionamento e colaboração.
-
-A versão publicada no GitHub Pages, na branch `main`, utiliza HTML e CSS estáticos. A versão em desenvolvimento na `redesign-vercel` usa Vite multipágina, Bun e JavaScript pontual.
-
-### Aplicação
-
-A proposta técnica inicial prevê a utilização de React com TypeScript e SCSS no frontend, além de Node.js e TypeScript no backend.
-
-O desenvolvimento da aplicação é mantido em um repositório independente.
-
-## Executando o website localmente
-
-**1. Clone o repositório:**
-
-`git clone https://github.com/nguysutf/cappyo-website.git`
-
-**2. Acesse o diretório:**
-
-`cd cappyo-website`
-
-**3. Na versão do GitHub Pages, abra `index.html` em um navegador.** Para executar a versão da `redesign-vercel`, use os comandos a seguir.
-
-### Ambiente de desenvolvimento da branch `redesign-vercel`
-
-Use Node.js 24 e Bun 1.4.0. O Vite serve e compila as páginas HTML existentes. O build gera `dist/` com a landing page, as páginas em `/docs/` e o roteiro original em Markdown.
+Considera-se que o Node.js e o Bun já estão instalados. Caso contrário, acesse [nodejs.org](https://nodejs.org/) e [bun.sh](https://bun.sh/).
 
 ```sh
-bun install --frozen-lockfile
-bun run dev
-bun run check
-bun run preview
+$ git clone https://github.com/nguysutf/cappyo-website.git
+
+$ cd cappyo-website
+
+$ bun install --frozen-lockfile
 ```
 
-`check` executa o lint das páginas-fonte, o build e a validação do HTML gerado da landing page. O mesmo comando está no workflow de GitHub Actions para pushes na `redesign-vercel` e PRs que tenham essa branch como destino. A configuração de lint preserva as âncoras, os estilos em atributos e as convenções de marcação das páginas acadêmicas existentes. Adicione checagem de tipos se o projeto passar a incluir código TypeScript.
+## Executar o website
 
-O Dialog do UI SDK Web Components só é carregado ao acionar **Ampliar captura**. A ação abre a imagem diretamente quando o JavaScript está desativado. O menu mobile usa `<details>`.
+```sh
+$ bun run dev
+```
 
-As imagens da demonstração e do feedback vêm da lição **Comandos básicos**, no desafio **Usuários Ativos**, e a imagem da trilha mostra uma sessão de demonstração com dados simulados. [Revisão do Cappyo App usada nas capturas](https://github.com/nguysutf/cappyo/tree/3b2dad4bbe8e913806203e4b4d7e83e7137effea)
+O website fica disponível em `http://localhost:5173`.
 
-#### Videoaulas na landing page
+Outros comandos disponíveis na raiz do repositório:
 
-Os cinco módulos seguem a ordem do [roteiro pedagógico](./docs/roteiro.html). Os títulos dos módulos ficam em `scripts/video-lessons.js`. Quando publicar uma aula, adicione o objeto `video` ao módulo correspondente com ID do YouTube, título publicado, descrição, duração em segundos, informação sobre as legendas e caminho da miniatura local em 16:9. As entradas que ainda não têm vídeo aparecem como **Em breve**.
-
-As cinco aulas publicadas estão disponíveis na landing page. A lista local segue a numeração do roteiro pedagógico, mesmo que a playlist no YouTube apareça em outra ordem. O link **Abrir playlist no YouTube** fica ao fim da lista de aulas. [Playlist do Cappyo](https://www.youtube.com/playlist?list=PLAzgd3suwIbg)
-
-O Vite gera a lista e o conteúdo inicial. No celular, **Selecionar aula** abre e fecha a lista quando há vídeos publicados. Com todas as aulas indisponíveis, o botão aparece como **Ver lista de aulas**. Ao trocar para outra aula disponível, o player anterior é removido, o link externo é atualizado e a nova aula fica na miniatura até o próximo acionamento.
-
-A miniatura é servida pelo Cappyo e permanece visível durante o carregamento do iframe oficial em modo de privacidade aprimorada. Clique ou toque na miniatura, ou acione **Carregar player** pelo teclado, e use o botão de reprodução do YouTube quando os controles aparecerem. A reprodução começa dentro do iframe por ação do visitante. O link **Abrir aula no YouTube** fica disponível durante todo o processo, inclusive com JavaScript desativado ou quando a incorporação é bloqueada. O iframe envia a origem do site como Referer com a política `strict-origin-when-cross-origin`. Ao cadastrar uma aula, confira em desktop e mobile a incorporação, a reprodução, as legendas e a tela cheia. Valide também o HTML gerado com `bunx --no-install html-validate dist/index.html`. [Incorporação de vídeos no YouTube](https://support.google.com/youtube/answer/171780?hl=pt-BR)
-
-Para usar o Impeccable no Codex de outra máquina, confirme a presença de `$impeccable`. Se o skill estiver ausente, execute `bunx impeccable install`, selecione Codex, o escopo do projeto e recuse os hooks opcionais. Reabra a sessão para carregar a instalação. [Instalação do Impeccable](https://impeccable.style/tutorials/getting-started/)
-
-O repositório guarda o contexto de produto e design e a configuração da superfície do Impeccable. Os mockups e relatórios com capturas de teste ficam nas pastas locais `.impeccable/mocks/` e `.impeccable/review/`. As capturas do aplicativo exibidas no site fazem parte dos assets versionados.
-
-Antes de liberar uma alteração, abra o build em tamanhos de celular, tablet e desktop. Verifique o foco visível, a ordem de Tab e Shift+Tab, o acionamento por Enter ou Espaço e o fechamento por Escape e retorno do foco em diálogos. Rode axe ou Lighthouse para acessibilidade. Confira títulos, descrições, canônicos e links indexáveis. Em Lighthouse mobile, compare LCP, CLS e TBT com a referência inicial. Avalie INP com dados de campo quando houver tráfego suficiente. Ao incluir a videoaula, confira as legendas e a alternativa de abrir o vídeo no YouTube. [Web Vitals](https://web.dev/articles/vitals)
-
-#### Futura publicação na Vercel
-
-O GitHub Pages publica a raiz da `main`. A Vercel usará uma branch própria e a configuração versionada em [vercel.json](./vercel.json).
-
-| Configuração | Valor |
+| Comando | Descrição |
 | --- | --- |
-| Repositório | `nguysutf/cappyo-website` |
-| Framework Preset | Vite |
-| Root Directory | Raiz do repositório (`.`) |
-| Node.js | 24.x |
-| Gerenciador de pacotes | Bun 1.4.0, com `bun.lock` |
-| Install Command | `bun x --package=bun@1.4.0 -- bun install --frozen-lockfile` |
-| Build Command | `bun run build` |
-| Output Directory | `dist` |
-| Barra final | `trailingSlash: true` preserva `/docs/` e os endereços com extensão |
-| Branch de produção proposta | `production-vercel`, criada a partir do commit aprovado quando a equipe autorizar a publicação |
-| Branch de Preview | `redesign-vercel` |
+| `bun run build` | Gera a versão de produção multipágina em `dist/` |
+| `bun run preview` | Serve a versão de produção localmente |
+| `bun run lint` | Valida `index.html` e `docs/**/*.html` com `html-validate` |
+| `bun run check` | Executa `lint`, `build` e valida `dist/index.html` |
 
-Em **Environment Variables**, habilite o acesso às variáveis de sistema da Vercel. O build usa `VERCEL_PROJECT_PRODUCTION_URL` para gerar o link canônico, `og:url` e `og:image` com URLs absolutas. Para escolher um endereço público diferente, defina `CAPPYO_SITE_URL` com a URL HTTPS completa. O título e a descrição vêm do HTML. Builds com `VERCEL_ENV=preview` recebem `noindex`. [Variáveis de sistema da Vercel](https://vercel.com/docs/environment-variables/system-environment-variables)
+### Metadados canônicos e Open Graph
 
-A importação pelo Git usa `main` por padrão, e o primeiro deploy de um projeto novo é de produção. Após a autorização da equipe, confirme que a fonte da primeira publicação é `production-vercel`. Se a importação selecionar `main` sem opção de alterar a branch antes do deploy, crie primeiro o projeto sem integração Git com `vercel link` e faça o primeiro deploy autorizado com `vercel deploy --prod` a partir da versão aprovada. Depois de conectar o repositório, selecione `production-vercel` em **Settings → Environments → Production → Branch Tracking** antes de novos pushes. [Integração Git](https://vercel.com/docs/git) · [Primeiro deploy pela CLI](https://vercel.com/docs/projects/deploy-from-cli)
+Para gerar `<link rel="canonical">`, `og:url` e `og:image` com URLs absolutas no build de produção, defina a variável `CAPPYO_SITE_URL`:
 
-Ainda é preciso confirmar a conta da equipe, a branch de produção e o domínio público. No primeiro deploy autorizado, confira `/`, `/docs/`, `/docs/roteiro.html`, `/docs/roteiros-videoaulas-cappyo.md` e `/media/compartilhar-cappyo.png`. Valide o canônico e o Open Graph em produção e o `noindex` em Preview.
+```sh
+$ CAPPYO_SITE_URL="https://cappyo.pages.dev/" bun run check
+```
 
-## Estrutura do repositório
+## Publicação
 
-Os principais arquivos e diretórios são:
+O website está publicado na **Cloudflare Pages** em [https://cappyo.pages.dev/](https://cappyo.pages.dev/), expondo as rotas:
 
-- `index.html` — página inicial de apresentação do Cappyo.
-- `assets/css/style.css` — estilos e regras de responsividade da landing page.
-- `docs/index.html` — documentação contendo a proposta acadêmica original do projeto.
-- `README.md` — apresentação e orientações gerais do repositório.
+- `/` — landing page principal
+- `/docs/` — documentação acadêmica do projeto
+- `/docs/roteiro.html` — roteiro pedagógico das cinco videoaulas
+- `/docs/roteiros-videoaulas-cappyo.md` — fonte em Markdown do roteiro
+- `/media/compartilhar-cappyo.png` — imagem de compartilhamento Open Graph (`1200×630`)
 
-A estrutura poderá ser ampliada conforme novos materiais didáticos forem incorporados.
+## Estrutura
 
-## Acessibilidade
-
-O website foi desenvolvido considerando práticas de acessibilidade e usabilidade, incluindo:
-
-- Utilização de elementos HTML semânticos.
-- Adaptação a diferentes tamanhos de tela.
-- Navegação por teclado.
-- Indicação visual de foco nos elementos interativos.
-- Link para acesso direto ao conteúdo principal.
-- Respeito à preferência do usuário por movimento reduzido.
-
-A acessibilidade também integra o planejamento dos materiais educacionais, especialmente por meio da previsão de legendas nas videoaulas.
-
-## Desenvolvimento e organização
-
-O desenvolvimento do Cappyo é realizado de forma colaborativa, com acompanhamento das atividades por meio do GitHub e do Trello.
-
-O planejamento contempla etapas de definição de escopo, estruturação dos conteúdos, desenvolvimento das funcionalidades, produção de materiais didáticos, testes, documentação e publicação.
-
-**Quadro de atividades:** https://trello.com/b/4BRoHoeM/cappyo
-
-## Equipe
-
-Projeto desenvolvido por estudantes da Universidade Tecnológica Federal do Paraná (UTFPR), campus Cornélio Procópio:
-
-| Integrante | Área de contribuição | Perfis públicos e evidência |
-| --- | --- | --- |
-| Caelayne Aparecida Ribeiro Soares | Apoio à arquitetura do app | [GitHub](https://github.com/caelayne7) · [LinkedIn](https://www.linkedin.com/in/caelayne-aparecida-ribeirosoares7ab68235a/). A conta do GitHub publica esse LinkedIn, que identifica a integrante pelo nome completo e pelo vínculo com a UTFPR. A atribuição de apoio consta na proposta acadêmica. |
-| Iandê de Freitas Richalski | Frontend e gamificação | [GitHub](https://github.com/ianderichalski) · [LinkedIn](https://www.linkedin.com/in/ianderichalski/), publicado pela conta. As contribuições ao app incluem [a trilha SQL](https://github.com/nguysutf/cappyo/commit/2b3f17f03) e [o sistema de XP e níveis](https://github.com/nguysutf/cappyo/commit/ba0c7e41b). |
-| João Vitor de Oliveira Pinho | Desenvolvimento e exercícios de SQL | [GitHub](https://github.com/jvopinho) · [LinkedIn](https://www.linkedin.com/in/jvopinho/), publicado pela conta. A autoria do [exercício de escrita de SQL](https://github.com/nguysutf/cappyo/commit/2b0ee38d1) está associada ao mesmo GitHub. |
-| Luiz Felipe Fernandes Ramos | Website, documentação e testes | [GitHub](https://github.com/LFelipeRamos) · [LinkedIn](https://www.linkedin.com/in/luizfelipefernanderamos/), publicado pela conta. O histórico registra [a landing page original](https://github.com/nguysutf/cappyo-website/commit/ffb8bf06e) e [a navegação da documentação](https://github.com/nguysutf/cappyo-website/commit/a48e59686). A atribuição de testes consta na proposta. |
-| Pedro Lucas Sales Larini | Roteiros e produção de videoaulas | [GitHub](https://github.com/peluca2007) · [LinkedIn](https://www.linkedin.com/in/pedro-lucas-sales-larini-7a885b1a4/), publicado pela conta. O histórico vincula essa conta ao [roteiro de videoaulas](https://github.com/nguysutf/cappyo-website/commit/bc44c069a). A proposta registra gravação e edição. |
-
-As áreas seguem a [atribuição de responsabilidades da proposta acadêmica](./docs/index.html#6-atribui-o-de-responsabilidades) e o histórico disponível. As atribuições compartilhadas são áreas de atuação e precisam ser confirmadas com a equipe caso sejam detalhadas por entrega ou autoria. A correspondência dos dez perfis foi conferida em novembro de 2026. Os cinco Currículos Lattes ficam pendentes de confirmação.
-
-Cada perfil usa o avatar público da conta GitHub verificada, servido pelo próprio GitHub em tamanho reduzido, com iniciais do Cappyo como alternativa se a imagem falhar. Os ícones sob o nome e a contribuição abrem os perfis confirmados em nova aba. Os links são acessíveis por teclado e funcionam com JavaScript desativado. Um ícone de Currículo Lattes só será incluído quando a identidade e a URL estiverem confirmadas.
-
-Os cartões usam o Invertocat preto oficial do GitHub e o ícone azul [in]® do LinkedIn, preservando as cores e proporções originais. [Diretrizes do GitHub](https://brand.github.com/foundations/logo) · [Diretrizes do LinkedIn](https://brand.linkedin.com/in-logo)
-
-### Assinatura institucional
-
-A seção **Criado na UTFPR** usa a aplicação reduzida do logotipo colorido. O SVG local contém os cinco contornos originais extraídos do PDF vetorial da versão horizontal e conserva suas cores e proporções. O manual de 2024 orienta retirar o nome por extenso do desenho em aplicações reduzidas. O nome da universidade e o campus continuam em texto na seção. A marca é aplicada sobre branco com largura de 112 a 144 px, junto à descrição da origem acadêmica. [PDF oficial da versão horizontal](https://www.utfpr.edu.br/comunicacao/design/marca-da-utfpr/utfpr-identidade-visual_horizontalcolorida.pdf/@@download/file) · [Manual da UTFPR, p. 10 e 13](https://www.utfpr.edu.br/comunicacao/design/manual-de-uso-da-identidade-visual-da-utfpr/identidade-visual-utfpr-2016-a4-1.pdf/@@display-file/file#page=10)
+- `index.html` — landing page principal do Cappyo.
+- `assets/css/style.css` — tokens de design alinhados ao app, layout responsivo e componentes interativos.
+- `assets/js/landing.js` — trilha interativa em curva SVG, animações do Cappy (`espiando` e `acertou`), laboratório interativo e player sob demanda das videoaulas.
+- `assets/brand/` e `assets/fonts/` — logo oficial, poses do Cappy e fonte `Nunito Variable` hospedada localmente.
+- `docs/` — documentação acadêmica (`index.html`), roteiro pedagógico (`roteiro.html`) e fonte Markdown.
+- `scripts/video-lessons.js` — catálogo e renderização em tempo de build das cinco videoaulas.
+- `public/` — favicons (`cappy-circulo`), `apple-touch-icon.png` e imagem Open Graph.
+- `DESIGN.md` e `PRODUCT.md` — documentação de design tokens e contexto do produto.
 
 ## Licença
 
-O Cappyo foi concebido como um Recurso Educacional Aberto, com o propósito de facilitar o acesso ao conhecimento.
-
-A licença de distribuição e reutilização do código e dos materiais didáticos ainda precisa ser formalmente definida e documentada no repositório.
-
----
-
-**Cappyo — Aprenda SQL de forma interativa.**
-
-Projeto acadêmico desenvolvido na UTFPR — Campus Cornélio Procópio, 2026.
+Recurso Educacional Aberto desenvolvido na UTFPR. A aplicação principal ([nguysutf/cappyo](https://github.com/nguysutf/cappyo)) é distribuída sob a licença MIT; a inclusão formal do arquivo `LICENSE` neste repositório segue o mesmo padrão do projeto.

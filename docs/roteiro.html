@@ -6,12 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Roteiro pedagógico das cinco videoaulas introdutórias de SQL do projeto Cappyo.">
   <title>Cappyo — Roteiro pedagógico das videoaulas</title>
+  <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
   <style>
     :root {
-      --azul: #2E75B6;
-      --azul-escuro: #1F4E78;
-      --cinza-texto: #2b2b2b;
-      --linha: #d9e2ec;
+      --azul: #7c3aed;
+      --azul-escuro: #2e1065;
+      --cinza-texto: #0f172a;
+      --linha: #e2e8f0;
     }
 
     * {
@@ -19,13 +21,13 @@
     }
 
     body {
-      font-family: Calibri, "Segoe UI", Arial, sans-serif;
+      font-family: 'Nunito Variable', 'Nunito', system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
       max-width: 960px;
       margin: 0 auto;
       padding: 48px 32px 80px;
       line-height: 1.55;
       color: var(--cinza-texto);
-      background: #ffffff;
+      background: #f8fafc;
     }
 
     h1 {
@@ -85,11 +87,11 @@
     }
 
     tr:nth-child(even) td {
-      background-color: #f4f8fc;
+      background-color: #f8fafc;
     }
 
     tr:last-child td {
-      background-color: #dceaf7;
+      background-color: #f5f3ff;
       font-weight: 600;
     }
 
@@ -122,7 +124,7 @@
     }
 
     .documentacao-nav a:hover {
-      background: #eef5fb;
+      background: #f5f3ff;
     }
 
     a:focus-visible {
@@ -133,9 +135,10 @@
     code {
       font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
       font-size: 0.91em;
-      background: #eef5fb;
+      background: #f5f3ff;
+      color: #5b21b6;
       padding: 2px 5px;
-      border-radius: 3px;
+      border-radius: 4px;
       overflow-wrap: anywhere;
     }
 
@@ -159,8 +162,8 @@
     }
 
     .documentacao-nav a[aria-current="page"] {
-      background-color: #eef5fb;
-      border-color: #cbdfee;
+      background-color: #f5f3ff;
+      border-color: #ddd6fe;
     }
 
     .tabela-wrapper {

@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cappyo | Aprenda SQL com desafios guiados</title>
-  <meta name="description" content="Veja como o Cappyo guia sua primeira consulta SQL, do enunciado ao resultado. Conheça a trilha e consulte os materiais de apoio.">
-  <meta name="theme-color" content="#faf6ef">
+  <title>Cappyo | Aprenda SQL jogando</title>
+  <meta name="description" content="Aprenda SQL no navegador com trilha gamificada, teoria direta, videoaulas e laboratório livre no Cappyo App.">
+  <meta name="theme-color" content="#f8fafc">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Cappyo">
-  <meta property="og:title" content="Cappyo | Aprenda SQL com desafios guiados">
-  <meta property="og:description" content="Da primeira pergunta ao resultado da consulta. Conheça a experiência do Cappyo App, a trilha de SQL e os materiais de apoio.">
+  <meta property="og:title" content="Cappyo | Aprenda SQL jogando">
+  <meta property="og:description" content="Da primeira consulta ao JOIN: pratique SQL com 5 módulos, 29 lições interativas, videoaulas e laboratório livre no navegador.">
   <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="./favicon-16.png" type="image/png" sizes="16x16">
   <link rel="icon" href="./favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="./favicon-48.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180">
-  <link rel="preload" href="./assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./assets/css/style.css">
   <script type="module" src="./assets/js/landing.js"></script>
 </head>
@@ -25,21 +25,25 @@
   <header class="site-header" id="inicio">
     <div class="shell header-layout">
       <a class="header-brand" href="./">
-        <img src="./assets/brand/cappyo-horizontal.webp" width="360" height="160" alt="Cappyo, início">
+        <img src="./assets/brand/cappyo-horizontal.webp" width="485" height="337" alt="Cappyo, início">
       </a>
       <nav class="site-nav" aria-label="Navegação principal">
-        <a href="#como-funciona">Como funciona</a>
         <a href="#trilha">Trilha</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#demonstracao">Laboratório</a>
         <a href="#videoaula">Videoaulas</a>
         <a href="#projeto">Projeto</a>
       </nav>
+      <a class="header-cta" href="https://cappyo-3k56.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir o app <span class="arrow" aria-hidden="true"></span></a>
       <details class="mobile-nav">
         <summary><span class="menu-icon" aria-hidden="true"></span>Menu</summary>
         <nav aria-label="Navegação no celular">
-          <a href="#como-funciona">Como funciona</a>
           <a href="#trilha">Trilha</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#demonstracao">Laboratório</a>
           <a href="#videoaula">Videoaulas</a>
           <a href="#projeto">Projeto</a>
+          <a class="mobile-cta" href="https://cappyo-3k56.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir o Cappyo App</a>
         </nav>
       </details>
     </div>
@@ -49,102 +53,279 @@
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-intro">
         <h1 id="hero-title">Sua primeira <span>consulta SQL.</span></h1>
-        <div class="hero-copy">
-          <p>Do enunciado ao resultado, pratique SQL com desafios guiados no <strong>Cappyo App.</strong></p>
-          <a class="primary-action" href="#demonstracao">Ver como o app funciona <span class="arrow arrow-down" aria-hidden="true"></span></a>
-          <p class="app-status">Acesso público em preparação</p>
+        <div class="hero-cappy-bubble">
+          <img class="hero-cappy" src="./assets/brand/cappy-oculos.webp" width="280" height="330" fetchpriority="high" draggable="false" alt="">
+          <div class="hero-speech">
+            <p>Do enunciado ao resultado, pratique SQL <strong>gratuitamente no navegador</strong> com desafios guiados e laboratório livre no <strong>Cappyo App</strong>.</p>
+          </div>
         </div>
       </div>
-      <div class="notebook" id="demonstracao" tabindex="-1">
-        <div class="challenge">
-          <h2>Como encontrar só os usuários ativos?</h2>
-          <p>Na lição inicial, use <code>WHERE</code> para retornar o nome e o e-mail de quem está ativo.</p>
-          <pre class="query"><code><span>SELECT</span> name, email
-<span>FROM</span> users
-<span>WHERE</span> active = <b>true</b>;</code></pre>
-          <p class="result-count">3 linhas retornadas</p>
+
+      <div class="trail trail--hero" id="trilha" tabindex="-1">
+        <div>
+          <h2 class="section-title" id="trail-title">Sua trilha de SQL.</h2>
+          <p class="section-copy">Todos os cinco módulos já estão liberados no app. Selecione um módulo ou clique nos nós da trilha para explorar as etapas.</p>
+          <ul class="trail-list" aria-label="Módulos da trilha de SQL">
+            <li data-module="primary">
+              <button type="button" class="trail-module-btn" data-module-select="sql-basico" aria-pressed="true">
+                <span class="trail-module-num" aria-hidden="true">1</span>
+                <span class="trail-module-info">
+                  <strong>SQL Básico</strong>
+                  <span class="trail-module-desc">Tabelas, SELECT, filtros iniciais e ordenação</span>
+                </span>
+                <span class="lesson-status">5 lições</span>
+              </button>
+            </li>
+            <li data-module="success">
+              <button type="button" class="trail-module-btn" data-module-select="manipulacao" aria-pressed="false">
+                <span class="trail-module-num" aria-hidden="true">2</span>
+                <span class="trail-module-info">
+                  <strong>Manipulação de Dados</strong>
+                  <span class="trail-module-desc">INSERT, UPDATE, DELETE e transações seguras</span>
+                </span>
+                <span class="lesson-status">6 lições</span>
+              </button>
+            </li>
+            <li data-module="warning">
+              <button type="button" class="trail-module-btn" data-module-select="where-avancado" aria-pressed="false">
+                <span class="trail-module-num" aria-hidden="true">3</span>
+                <span class="trail-module-info">
+                  <strong>WHERE Avançado</strong>
+                  <span class="trail-module-desc">AND, OR, IN, BETWEEN, LIKE e IS NULL</span>
+                </span>
+                <span class="lesson-status">5 lições</span>
+              </button>
+            </li>
+            <li data-module="info">
+              <button type="button" class="trail-module-btn" data-module-select="tabelas" aria-pressed="false">
+                <span class="trail-module-num" aria-hidden="true">4</span>
+                <span class="trail-module-info">
+                  <strong>Gerenciamento de Tabelas</strong>
+                  <span class="trail-module-desc">CREATE TABLE, chaves, ALTER, índices e schema</span>
+                </span>
+                <span class="lesson-status">7 lições</span>
+              </button>
+            </li>
+            <li data-module="secondary">
+              <button type="button" class="trail-module-btn" data-module-select="join" aria-pressed="false">
+                <span class="trail-module-num" aria-hidden="true">5</span>
+                <span class="trail-module-info">
+                  <strong>JOIN</strong>
+                  <span class="trail-module-desc">INNER JOIN, LEFT JOIN, aliases e agregações</span>
+                </span>
+                <span class="lesson-status">6 lições</span>
+              </button>
+            </li>
+          </ul>
         </div>
-        <ui-dialog>
-          <figure>
-            <div class="app-frame">
-              <div class="frame-label"><strong>Cappyo App</strong><span>Resultado da consulta</span></div>
-              <picture>
-                <source media="(max-width: 480px)" srcset="./assets/images/resultado-mobile.webp" width="319" height="236">
-                <img src="./assets/images/resultado-desktop.webp" width="752" height="484" fetchpriority="high" alt="Resultado no Cappyo App com três nomes de usuários ativos: João Silva, Maria Souza e Ana Costa. A tabela também mostra seus e-mails fictícios.">
-              </picture>
+
+        <section class="journey-preview" data-module="primary" aria-labelledby="journey-preview-title">
+          <div class="journey-banner">
+            <div class="journey-banner-copy">
+              <p class="journey-banner-kicker" data-journey-kicker>Módulo 1 · 5 lições</p>
+              <h3 id="journey-preview-title" data-journey-title>SQL Básico</h3>
+              <p class="journey-banner-desc" data-journey-desc>O que é um banco de dados, tabelas e o seu primeiro SELECT.</p>
             </div>
-            <figcaption class="capture-caption">
-              <span>Captura do app · dados simulados da lição</span>
-              <span>
-                <a class="capture-action" href="./media/desafio-usuarios-ativos.webp" data-capture-link>Ampliar captura</a>
-                <ui-dialog-trigger><button class="capture-action" type="button" data-capture-trigger hidden>Ampliar captura</button></ui-dialog-trigger>
-              </span>
-            </figcaption>
-          </figure>
-          <ui-dialog-backdrop class="capture-backdrop" hidden></ui-dialog-backdrop>
-          <ui-dialog-content class="capture-dialog" hidden>
-            <div class="dialog-heading">
-              <ui-dialog-title>Desafio Usuários Ativos</ui-dialog-title>
-              <ui-dialog-close><button class="close-dialog" type="button">Fechar</button></ui-dialog-close>
-            </div>
-            <ui-dialog-description>Captura da lição Comandos básicos no Cappyo App. A consulta retornou três linhas com dados simulados.</ui-dialog-description>
-            <picture>
-              <source media="(max-width: 650px)" srcset="./assets/images/desafio-mobile.webp" width="375" height="710">
-              <img src="./media/desafio-usuarios-ativos.webp" width="880" height="666" loading="lazy" alt="Tela da lição com o enunciado e as três linhas da tabela de usuários ativos.">
-            </picture>
-            <table class="result-table">
-              <caption>Dados simulados na captura</caption>
-              <thead><tr><th scope="col">Nome</th><th scope="col">E-mail</th></tr></thead>
-              <tbody>
-                <tr><td>João Silva</td><td>joao@example.com</td></tr>
-                <tr><td>Maria Souza</td><td>maria@example.com</td></tr>
-                <tr><td>Ana Costa</td><td>ana@example.com</td></tr>
-              </tbody>
-            </table>
-          </ui-dialog-content>
-        </ui-dialog>
+          </div>
+
+          <ol class="journey-path" data-journey-path>
+            <li class="journey-item journey-item--completed" data-step-index="0">
+              <button type="button" class="journey-node journey-node--golden" data-no="completed" aria-label="Lição 1: Comandos básicos, concluída na prévia">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </button>
+              <span class="journey-node-title" aria-hidden="true">Comandos básicos</span>
+            </li>
+            <li class="journey-item journey-item--completed" data-step-index="1">
+              <button type="button" class="journey-node journey-node--golden" data-no="completed" aria-label="Lição 2: Selecionando colunas, concluída na prévia">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </button>
+              <span class="journey-node-title" aria-hidden="true">Selecionando colunas</span>
+            </li>
+            <li class="journey-item journey-item--current" data-step-index="2">
+              <span class="journey-bubble" aria-hidden="true">Começar</span>
+              <button type="button" class="journey-node journey-node--active" data-no="current" aria-pressed="true" aria-label="Lição 3: Filtrando dados, selecionada na prévia">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                </svg>
+              </button>
+              <span class="journey-node-title" aria-hidden="true">Filtrando dados</span>
+            </li>
+            <li class="journey-item journey-item--locked" data-step-index="3">
+              <button type="button" class="journey-node journey-node--locked" data-no="locked" aria-label="Lição 4: Ordenando resultados, próxima etapa na prévia">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </button>
+              <span class="journey-node-title" aria-hidden="true">Ordenando resultados</span>
+            </li>
+            <li class="journey-item journey-item--locked" data-step-index="4">
+              <button type="button" class="journey-node journey-node--locked" data-no="locked" aria-label="Lição 5: Desafio: SELECT completo, próxima etapa na prévia">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </button>
+              <span class="journey-node-title" aria-hidden="true">Desafio: SELECT completo</span>
+            </li>
+          </ol>
+        </section>
       </div>
     </section>
 
     <section class="shell section method" id="como-funciona" aria-labelledby="method-title">
       <div>
         <h2 class="section-title" id="method-title">Da pergunta<br>ao feedback.</h2>
-        <p class="section-copy">Comece reconhecendo os comandos. Depois, complete uma consulta e escreva a sua para resolver o desafio.</p>
+        <p class="section-copy">Comece reconhecendo os comandos com o Cappy. Depois, complete consultas, teste no laboratório livre e acompanhe seu progresso.</p>
       </div>
       <div>
         <ol class="steps">
-          <li><div><h3>Entenda a tarefa</h3><p>Leia a pergunta e identifique os dados que você precisa.</p></div></li>
-          <li><div><h3>Monte sua consulta</h3><p>Escolha comandos, preencha lacunas e pratique a escrita em SQL.</p></div></li>
-          <li><div><h3>Confira o que aconteceu</h3><p>Compare o resultado com o enunciado e leia a explicação do app.</p></div></li>
+          <li><div><h3>Entenda o conceito</h3><p>Leia a teoria curta do módulo ou assista à videoaula de apoio antes de praticar.</p></div></li>
+          <li><div><h3>Resolva os desafios</h3><p>Escolha comandos, ordene cláusulas, preencha lacunas e escreva consultas reais em SQL.</p></div></li>
+          <li><div><h3>Receba feedback na hora</h3><p>Confira a explicação do Cappy a cada resposta e experimente livremente nas bases do laboratório.</p></div></li>
         </ol>
-        <figure class="feedback">
-          <picture>
-            <source media="(max-width: 880px)" srcset="./assets/images/feedback-mobile.webp" width="375" height="179">
-            <img src="./assets/images/feedback-desktop.webp" width="660" height="110" loading="lazy" decoding="async" alt="Resposta correta no desafio Usuários Ativos. A consulta retornou os nomes e e-mails de todos os usuários ativos.">
-          </picture>
-          <figcaption class="capture-caption">Feedback do mesmo desafio no Cappyo App</figcaption>
-        </figure>
+        <div class="feedback-bar" data-feedback-bar>
+          <div class="feedback-main">
+            <div class="cappy-celebrate-stage" aria-hidden="true">
+              <div class="cappy-celebrate-shadow"></div>
+              <div class="cappy-celebrate-actor">
+                <img src="./assets/brand/cappy-comemorando.webp" width="280" height="259" loading="lazy" decoding="async" draggable="false" alt="">
+              </div>
+              <div class="cappy-celebrate-fx"></div>
+            </div>
+            <div class="feedback-copy">
+              <p class="feedback-title">Excelente! Resposta correta.</p>
+              <p class="feedback-text"><code>SELECT</code> recupera dados de uma ou mais tabelas.</p>
+            </div>
+          </div>
+          <button type="button" class="feedback-btn" data-feedback-replay>Continuar</button>
+        </div>
       </div>
     </section>
 
-    <section class="shell section trail" id="trilha" aria-labelledby="trail-title">
-      <div>
-        <h2 class="section-title" id="trail-title">Sua trilha de SQL.</h2>
-        <p class="section-copy">A lição Comandos básicos abre o percurso no app. Vidas, pontos de experiência (XP) e níveis acompanham a prática.</p>
-        <ul class="trail-list">
-          <li><strong>SQL Básico</strong><span class="lesson-status">Lição inicial no app</span></li>
-          <li><strong>Manipulação de Dados</strong><span>Planejado</span></li>
-          <li><strong>WHERE Avançado</strong><span>Planejado</span></li>
-          <li><strong>Gerenciamento de Tabelas</strong><span>Planejado</span></li>
-          <li><strong>JOIN</strong><span>Planejado</span></li>
-        </ul>
-      </div>
-      <figure class="trail-capture">
-        <div class="app-frame">
-          <img src="./assets/images/trilha-cappyo.webp" width="375" height="343" loading="lazy" decoding="async" alt="Trilha SQL Básico com a lição Comandos básicos, nível 1 e 60 XP em uma sessão de demonstração.">
+    <section class="shell section lab-showcase" id="demonstracao" aria-labelledby="lab-title" tabindex="-1">
+      <div class="notebook-stage">
+        <div class="notebook-cappy" aria-hidden="true">
+          <div class="cappy-peek-stage">
+            <div class="cappy-peek-actor">
+              <img src="./assets/brand/cappy-espiando.webp" width="329" height="229" draggable="false" alt="">
+              <span class="cappy-eyelid cappy-eyelid-left"></span>
+              <span class="cappy-eyelid cappy-eyelid-right"></span>
+            </div>
+          </div>
         </div>
-        <figcaption class="capture-caption">Trilha e XP no app · sessão de demonstração</figcaption>
-      </figure>
+        <div class="notebook">
+          <div class="challenge">
+            <div class="challenge-copy">
+              <p class="challenge-eyebrow">Laboratório de SQL</p>
+              <h2 id="lab-title">Como encontrar só os clientes ativos?</h2>
+              <p>Na base <code>Loja</code>, clique nos exemplos ou execute a consulta para ver o resultado na hora.</p>
+            </div>
+            <div class="challenge-foot">
+              <a class="text-link" href="https://cappyo-3k56.vercel.app/laboratorio" target="_blank" rel="noopener noreferrer">Testar no Laboratório <span class="arrow" aria-hidden="true"></span></a>
+            </div>
+          </div>
+
+          <div class="lab-widget" data-lab-widget>
+            <div class="lab-sidebar">
+              <p class="lab-sidebar-title">Tabelas · Loja</p>
+              <details class="lab-table-card" open>
+                <summary>
+                  <span class="lab-chevron" aria-hidden="true"></span>
+                  <strong>clientes</strong>
+                </summary>
+                <p class="lab-table-desc">Pessoas cadastradas na loja.</p>
+                <ul class="lab-col-list">
+                  <li><code>id</code><span class="lab-type">INTEGER</span><span class="lab-pk">PK</span></li>
+                  <li><code>nome</code><span class="lab-type">TEXT</span></li>
+                  <li><code>email</code><span class="lab-type">TEXT</span></li>
+                  <li><code>cidade</code><span class="lab-type">TEXT</span></li>
+                  <li><code>ativo</code><span class="lab-type">BOOLEAN</span></li>
+                </ul>
+              </details>
+              <details class="lab-table-card">
+                <summary>
+                  <span class="lab-chevron" aria-hidden="true"></span>
+                  <strong>produtos</strong>
+                </summary>
+                <p class="lab-table-desc">Itens à venda.</p>
+                <ul class="lab-col-list">
+                  <li><code>id</code><span class="lab-type">INTEGER</span><span class="lab-pk">PK</span></li>
+                  <li><code>nome</code><span class="lab-type">TEXT</span></li>
+                  <li><code>categoria</code><span class="lab-type">TEXT</span></li>
+                  <li><code>preco</code><span class="lab-type">DECIMAL</span></li>
+                  <li><code>estoque</code><span class="lab-type">INTEGER</span></li>
+                </ul>
+              </details>
+              <details class="lab-table-card">
+                <summary>
+                  <span class="lab-chevron" aria-hidden="true"></span>
+                  <strong>pedidos</strong>
+                </summary>
+                <p class="lab-table-desc">Compras feitas pelos clientes.</p>
+                <ul class="lab-col-list">
+                  <li><code>id</code><span class="lab-type">INTEGER</span><span class="lab-pk">PK</span></li>
+                  <li><code>cliente_id</code><span class="lab-type">INTEGER</span><span class="lab-fk">FK</span></li>
+                  <li><code>produto_id</code><span class="lab-type">INTEGER</span><span class="lab-fk">FK</span></li>
+                  <li><code>quantidade</code><span class="lab-type">INTEGER</span></li>
+                  <li><code>data</code><span class="lab-type">TEXT</span></li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="lab-work">
+              <div class="lab-examples" role="group" aria-label="Exemplos de consultas SQL">
+                <span class="lab-examples-label">Exemplos:</span>
+                <button type="button" class="lab-example-btn" data-lab-example="ativos" aria-pressed="true">Clientes ativos</button>
+                <button type="button" class="lab-example-btn" data-lab-example="clientes" aria-pressed="false">Ver clientes</button>
+                <button type="button" class="lab-example-btn" data-lab-example="filtrar" aria-pressed="false">Filtrar</button>
+                <button type="button" class="lab-example-btn" data-lab-example="ordenar" aria-pressed="false">Ordenar</button>
+                <button type="button" class="lab-example-btn" data-lab-example="join" aria-pressed="false">JOIN</button>
+              </div>
+
+              <div class="lab-editor">
+                <div class="lab-editor-top">
+                  <span class="lab-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                  <span class="lab-editor-lang">SQL</span>
+                </div>
+                <pre class="lab-code"><code data-lab-code><span class="sql-kw">SELECT</span> nome, email
+<span class="sql-kw">FROM</span> clientes
+<span class="sql-kw">WHERE</span> ativo = <span class="sql-lit">true</span>;</code></pre>
+                <div class="lab-editor-bar">
+                  <button type="button" class="lab-run-btn" data-lab-run>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>
+                    Executar consulta
+                  </button>
+                </div>
+              </div>
+
+              <div class="lab-result" data-lab-result>
+                <div class="lab-result-meta">
+                  <span data-lab-count>4 linhas retornadas</span>
+                  <span data-lab-time>Tempo de execução: 2 ms</span>
+                </div>
+                <div class="lab-table-wrap">
+                  <table class="lab-result-table">
+                    <thead data-lab-thead>
+                      <tr><th scope="col">nome</th><th scope="col">email</th></tr>
+                    </thead>
+                    <tbody data-lab-tbody>
+                      <tr><td>Ana Souza</td><td>ana@email.com</td></tr>
+                      <tr><td>Bruno Lima</td><td>bruno@email.com</td></tr>
+                      <tr><td>Diego Alves</td><td class="lab-null">NULL</td></tr>
+                      <tr><td>Elisa Rocha</td><td>elisa@email.com</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="shell video-lessons" id="videoaula" aria-labelledby="video-lessons-title">
@@ -269,10 +450,11 @@
   <footer class="site-footer">
     <div class="shell footer-layout">
       <a href="#inicio" class="wordmark" aria-label="Cappyo, voltar ao início">
-        <img src="./assets/brand/cappyo-mascote.webp" width="96" height="96" loading="lazy" decoding="async" alt="">
+        <img src="./assets/brand/cappyo-mascote.webp" width="191" height="192" loading="lazy" decoding="async" alt="">
         Cappyo
       </a>
       <nav aria-label="Materiais e código-fonte">
+        <a class="text-link" href="https://cappyo-3k56.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir Cappyo App</a>
         <a class="text-link" href="./docs/roteiro.html">Roteiro das videoaulas</a>
         <a class="text-link" href="https://github.com/nguysutf/cappyo">Código do app</a>
         <a class="text-link" href="https://github.com/nguysutf/cappyo-website">Código do site</a>

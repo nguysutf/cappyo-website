@@ -1,10 +1,10 @@
-name: Validação do redesign
+name: Validação do website
 
 on:
   push:
-    branches: [redesign-vercel]
+    branches: [main]
   pull_request:
-    branches: [redesign-vercel]
+    branches: [main]
 
 permissions:
   contents: read
